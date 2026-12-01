@@ -7,15 +7,25 @@
     <!-- Con esto incorporo refencia a Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display="swap" rel="stylesheet"> 
     
+    
+    <script src="script.js" defer></script>
+    <title>Carrousel de imágenes</title>
+
 </head>
 
 <body>
     <link rel="stylesheet" href="styles.css">
     
+    <!-- Esta clase la uso para dejar la parte superior fija -->
+    <div class="encabezado-fijo">  
+
     <header class="mi-encabezado">    
     </header>   
+    <h1> Brindando soluciones tecnológicas. Está ocurriendo. Es aquí. Es ahora. </h1>
     
-    <main>
+    
+
+<main>
 
  <!-- Este es el nuevo encabezado con los botones-->    
         <nav class="navegacion">
@@ -23,8 +33,35 @@
                 <li class="item"><a href="#Soluciones ERP">Soluciones ERP</a></li>                
                 <li class="item"><a href="#Agentes IA">Agentes IA</a></li>                
                 <li class="item"><a href="#Soluciones Infraestructura IT">Soluciones Infraestructura IT</a></li>                                
+                <li class="item"><a href="#Contacto">Contacto</a></li>                                
             </ul>
         </nav>    
+
+    </div> <!-- Cierre de encabezado fijo -->
+
+        <h2>Tenemos la solución para tu actividad</h2>
+        
+<!-- Aqui vamos a poner la calesita de imagenes -->
+        <div class="carrusel">
+            <div class="pista">
+
+                <img src="https://www.dataplus.com.ar/ImagenesMkt/Carrusel/Para%20IG%20y%20Facebook.jpg" alt="Foto 1">
+                <img src="https://www.dataplus.com.ar/ImagenesMkt/Carrusel/Metalurgicas.jpg" alt="Foto 2">
+                <img src="https://www.dataplus.com.ar/ImagenesMkt/Carrusel/ImagenGemini.jpg" alt="Foto 3">
+                <img src="https://www.dataplus.com.ar/ImagenesMkt/Carrusel/Ferreterias%20By%20Gemini.jpg" alt="Foto 4">
+                <img src="https://www.dataplus.com.ar/ImagenesMkt/Carrusel/Dist%20Mayoristas.jpg" alt="Foto 5">
+                <img src="https://www.dataplus.com.ar/ImagenesMkt/Carrusel/Anuncio%20para%20IG.jpg" alt="Foto 6">
+
+                <!-- <img src="https://picsum.photos/600/400?random=1" alt="Foto 1">  Este es el ejemplo visto en clases-->
+                
+            </div>
+        
+            <div class="puntos"></div>
+            <button class="btn anterior">‹</button>
+            <button class="btn siguiente">›</button>
+        </div>
+<!-- Cierre de Calesita de imagentes -->
+
 
 
         <section class="resenas">
